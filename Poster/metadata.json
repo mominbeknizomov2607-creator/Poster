@@ -1,0 +1,6 @@
+{
+  "name": "AI Poster Maker",
+  "description": "Create stunning professional posters, banners, and social media graphics with AI in seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
